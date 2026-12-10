@@ -13,3 +13,7 @@
 | HTTP và TLS | [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112), [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) | Wire protocol; triển khai xác thực và handshake phải tùy SDK |
 
 [source-evidence.json](source-evidence.json) lưu URL và SHA-256 của nội dung đã truy xuất. Chạy `python scripts/fetch-sources.py` trên Windows để khôi phục cache cần cho các script tĩnh. Các nguồn registry/PyPI và trang web của hãng là snapshot theo ngày; metadata có thể thay đổi. Bản chỉ mục đã phát hành vẫn đọc được trong VS Code khi offline.
+
+## Sơ đồ SuperMini
+
+Hai mẫu tham chiếu được chọn từ dòng Nologo. GPIO và kiến trúc chip theo datasheet Espressif; trang hướng dẫn S3 của Nologo có đoạn mô tả nhầm kiến trúc CPU. Các hình SVG vẽ lại vị trí chân. [Nologo S3](https://www.nologo.tech/en/product/esp32/esp32s3supermini/esp32S3SuperMini.html) · [Nologo C3](https://www.nologo.tech/en/product/esp32/esp32c3SuperMini/esp32C3SuperMini.html) · [Bảng, hướng nhìn và ảnh đối chiếu](../docs/volume-1/appendices/B.md).

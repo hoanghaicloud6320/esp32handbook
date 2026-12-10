@@ -35,3 +35,5 @@ Không còn chương đang biên soạn. Trạng thái đã lưu đủ để ti�
 26 · Nguồn, sleep và wake · bản thảo và nguồn đã lưu.
 27 · Đọc crash, JTAG, watchdog và profiling · bản thảo và nguồn đã lưu.
 28 · Firmware tích hợp theo quyền sở hữu · bản thảo và nguồn đã lưu.
+
+2026-12-10 · Bổ sung ba sơ đồ SuperMini trong phụ lục B. Hai hình mặt USB-C giúp phân biệt S3FH4R2 (2 × 9 chân) với C3FN4 (2 × 8 chân); hình thứ ba ghi 20 pad GPIO mặt hàn của S3. Việc khớp với PCB người đọc vẫn cần so nhãn thực tế.

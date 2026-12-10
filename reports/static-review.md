@@ -59,3 +59,7 @@ python scripts/check-volume.py
 Đã đối chiếu 158 hash nguồn trong cache, tạo ba sơ đồ connector và các bảng GPIO, lập 188 mục khai báo theo header với 0 symbol yêu cầu bị thiếu. Kiểm tra cuối xác nhận 29 chương, 8 phụ lục, 4 env và các phân vùng flash nằm trong giới hạn profile. Mỗi ví dụ trong 16 ví dụ được chuẩn bị bằng lệnh prepare-example trong thư mục tạm, có main.cpp trùng khớp bản nguồn; thử lại với thư mục đã tồn tại bị từ chối đúng thiết kế. Các liên kết nội bộ đều phân giải được. Kết quả tổng hợp: STATIC CHECK PASS.
 
 Chưa chạy pio run hoặc các lệnh nạp. Không có số liệu thời gian thực, kích thước binary hoặc công suất đo được. Bằng chứng phần cứng còn cần gồm ảnh hai mặt, mã module, revision và schematic. Các giới hạn này đã được ghi trong từng profile.
+
+### Bổ sung sơ đồ SuperMini · 2026-12-10
+
+Đối chiếu 18 chân mép và 20 pad GPIO mặt hàn trên mẫu S3FH4R2, 16 chân mép trên mẫu C3FN4. Đã render và kiểm tra hướng nhìn, thứ tự chân, cụm nguồn và nhãn ở cả ba SVG mới. Kiểm tra tĩnh toàn tập đạt với 6 hình, 213 liên kết nội bộ và 161 hash nguồn. PCB thực tế của người đọc vẫn ở mức PROVISIONAL.

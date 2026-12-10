@@ -68,7 +68,7 @@ for name,mib in profiles.items():
         previous = begin+size
     verify((root / f"board-profiles/{name}/README.md").is_file(), name+" profile")
 svgs = list((book/"assets").glob("*.svg"))
-verify(len(svgs)==3,"reference kit diagrams")
+verify({p.stem for p in svgs} == {"esp32","esp32s3","esp32c3","s3-supermini","s3-supermini-back","c3-supermini"}, "reference pin diagrams")
 for svg in svgs:
     ElementTree.parse(svg)
 examples = sorted((root/"examples/volume-1").glob("*.cpp"))

@@ -1,13 +1,13 @@
 # B · Chân vật lý và giới hạn sử dụng
 
-**PROVISIONAL cho A–D.** Ba sơ đồ đánh số theo connector của kit Espressif cụ thể. Đối chiếu bản vẽ mặt trước của hãng trước khi xác định chiều. Hai board S3 dùng chung bảng chức năng SoC; kích thước, số chân, nhãn, vị trí LED và dây USB của SuperMini vẫn UNVERIFIED. Không dùng header kit lớn để xác định chân theo vị trí trên board nhỏ.
+Chọn hình theo mẫu PCB. Với hai SuperMini, đặt mặt có vỏ kim loại của USB-C hướng về phía bạn và miệng cổng hướng lên. Ba chân nguồn ở góc trên bên phải là mốc nhận dạng thứ hai. Hình mặt hàn S3 có hướng nhìn riêng. Bốn profile vẫn ở mức PROVISIONAL đối với board thực tế của người đọc.
 
 | Board đích | Bằng chứng vật lý hiện có | Bảng tham chiếu |
 |---|---|---|
 | A · D0WD-V3 | Chưa có module/revision thực | DevKitC V4 với WROOM-32E |
 | B · S3 N16R8 | Cấu hình bộ nhớ có điều kiện theo mã module | DevKitC-1 v1.1, loại trừ chân bộ nhớ Octal |
-| C · S3 N4R2 SuperMini | Chưa có thứ tự hai hàng chân | Chỉ tra GPIO của S3 theo số; không dùng vị trí J1/J3 |
-| D · C3 SuperMini | Chưa có revision hoặc đường USB xác nhận | Chỉ tra GPIO của C3 theo số; không dùng vị trí J1/J3 |
+| C · S3 N4R2 SuperMini | Mẫu Nologo ESP32-S3FH4R2, mỗi cạnh 9 chân | [Mặt USB-C](../assets/s3-supermini.svg) · [20 pad GPIO mặt hàn](../assets/s3-supermini-back.svg) |
+| D · C3 SuperMini | Mẫu Nologo ESP32-C3FN4, mỗi cạnh 8 chân | [Mặt USB-C](../assets/c3-supermini.svg) |
 
 ## Hướng, pull, PWM, ngắt và wake
 
@@ -21,6 +21,47 @@ GPIO input có thể làm nguồn ngắt; pad output hợp lệ có thể nối 
 
 RTC GPIO trong bảng chỉ ra miền low-power. Wake còn phụ thuộc nguồn wake, mode ngủ và mức kích. Classic dùng tập RTC IO cho EXT0/EXT1; S3 có RTC IO 0–21; C3 dùng GPIO deep-sleep wake được hỗ trợ trên GPIO0–5. Chân đã bị board kéo mức vẫn có thể đánh thức tức thì. Xem [chương 26](../chapters/26.md). Các cột ADC/DAC/touch rỗng (—) nghĩa là không có ánh xạ trong bảng connector đang trích; tra datasheet nếu cần chức năng khác.
 
+
+## ESP32-S3 SuperMini · Nologo
+
+![Mặt USB-C và hai hàng chân của ESP32-S3 SuperMini](../assets/s3-supermini.svg)
+
+| Hàng tính từ USB-C | Nhãn bên trái | Tín hiệu | Nhãn bên phải | Tín hiệu |
+|---|---|---|---|---|
+| 1 | TX | GPIO43 · UART0 TX | 5V | 5 V |
+| 2 | RX | GPIO44 · UART0 RX | GND | GND |
+| 3 | 1 | GPIO1 | 3V3 | 3,3 V |
+| 4 | 2 | GPIO2 | 13 | GPIO13 · MISO |
+| 5 | 3 | GPIO3 · strap | 12 | GPIO12 · SCK |
+| 6 | 4 | GPIO4 | 11 | GPIO11 · MOSI |
+| 7 | 5 | GPIO5 | 10 | GPIO10 · SS |
+| 8 | 6 | GPIO6 | 9 | GPIO9 · SCL |
+| 9 | 7 | GPIO7 | 8 | GPIO8 · SDA |
+
+GPIO48 nối LED theo Nologo. Hình kế tiếp dành cho các pad hàn trực tiếp trên PCB S3FH4R2. Lật board quanh trục dọc, giữ mép USB-C phía trên. GPIO33–37 có ràng buộc bộ nhớ khác trên bản Octal như N16R8.
+
+![Các pad hàn mặt sau S3FH4R2](../assets/s3-supermini-back.svg)
+
+Đối chiếu ngày 2026-12-10. [Trang sản phẩm Nologo](https://www.nologo.tech/en/product/esp32/esp32s3supermini/esp32S3SuperMini.html) · [Hình đối chiếu vị trí chân](https://projedefteri.com/en/blog/esp32-s3-supermini-pinout-guide/).
+
+## ESP32-C3 SuperMini · Nologo
+
+![Mặt USB-C và hai hàng chân của ESP32-C3 SuperMini](../assets/c3-supermini.svg)
+
+| Hàng tính từ USB-C | Nhãn bên trái | Tín hiệu | Nhãn bên phải | Tín hiệu |
+|---|---|---|---|---|
+| 1 | 5 | GPIO5 · MISO | 5V | 5 V |
+| 2 | 6 | GPIO6 · MOSI | G | GND |
+| 3 | 7 | GPIO7 · SS | 3.3 | 3,3 V |
+| 4 | 8 | GPIO8 · SDA / LED / strap | 4 | GPIO4 · SCK |
+| 5 | 9 | GPIO9 · SCL / BOOT | 3 | GPIO3 |
+| 6 | 10 | GPIO10 | 2 | GPIO2 · strap |
+| 7 | 20 | GPIO20 · UART0 RX | 1 | GPIO1 |
+| 8 | 21 | GPIO21 · UART0 TX | 0 | GPIO0 |
+
+LED xanh nối GPIO8 và nút BOOT dùng GPIO9 trên mẫu này. Nếu thấy cụm 5V/GND/3V3 ở bên trái khi mép USB ở trên, hãy kiểm tra xem bạn có đang nhìn mặt hàn hay không.
+
+Đối chiếu ngày 2026-12-10. [Trang sản phẩm Nologo](https://www.nologo.tech/en/product/esp32/esp32c3SuperMini/esp32C3SuperMini.html) · [Hình đối chiếu vị trí chân](https://github.com/sigmdel/supermini_esp32c3_sketches/blob/213f383cbd7939d213e90e85b6332e887be8afba/images/pinout_top_big.png).
 
 ## ESP32-DevKitC V4
 
@@ -66,6 +107,8 @@ RTC GPIO trong bảng chỉ ra miền low-power. Wake còn phụ thuộc nguồn
 | J3.17 | D1 | I/O | GPIO8 |
 | J3.18 | D0 | I/O | GPIO7 |
 | J3.19 | CLK | I/O | GPIO6 |
+
+[Ảnh mặt linh kiện có chú thích của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/_images/esp32-devkitc-v4-functional-overview.png)
 
 Nguồn phần cứng theo đúng kit và revision, bảng Header Block. [Hướng dẫn của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html)
 
@@ -120,6 +163,8 @@ Nguồn phần cứng theo đúng kit và revision, bảng Header Block. [Hướ
 | J3.21 | G | G | — |
 | J3.22 | G | G | — |
 
+[Ảnh mặt linh kiện có chú thích của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3-DevKitC-1_v2-annotated-photo.png)
+
 Nguồn phần cứng theo đúng kit và revision, bảng Header Block. [Hướng dẫn của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html)
 
 ## ESP32-C3-DevKitM-1
@@ -158,6 +203,8 @@ Nguồn phần cứng theo đúng kit và revision, bảng Header Block. [Hướ
 | J3.13 | IO18 | I/O/T | GPIO18, USB_D- |
 | J3.14 | IO19 | I/O/T | GPIO19, USB_D+ |
 | J3.15 | GND | G | — |
+
+[Ảnh mặt linh kiện có chú thích của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/_images/esp32-c3-devkitm-1-v1-annotated-photo.png)
 
 Nguồn phần cứng theo đúng kit và revision, bảng Header Block. [Hướng dẫn của Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html)
 

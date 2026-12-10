@@ -156,3 +156,6 @@ arduino package/package_esp32_index.template.json
 arduino libraries/USB/examples/USBHostMouse/USBHostMouse.ino
 arduino libraries/USB/examples/USBHostMSC_Test/USBHostMSC_Test.ino
 arduino libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino
+live https://raw.githubusercontent.com/sigmdel/supermini_esp32c3_sketches/213f383cbd7939d213e90e85b6332e887be8afba/images/pinout_top_big.png
+live https://projedefteri.com/img/esp32-s3-supermini-pinout-en.webp
+live https://projedefteri.com/img/esp32-s3-supermini-back-pads-en.webp

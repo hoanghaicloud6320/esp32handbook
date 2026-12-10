@@ -8,3 +8,5 @@
 | Thời gian thực, RF, wake và điện năng | UNVERIFIED | Đo với đúng board, pin và nguồn sử dụng |
 
 Các mục này chỉ hạn chế kết luận tương ứng. Quy trình mặc định dùng kiểm tra tĩnh.
+
+Hai profile SuperMini đã có hình theo mẫu Nologo. Khi so PCB thực tế, kiểm tra số hàng chân, nhãn 5V/GND, mã chip và vị trí TX/RX theo [phụ lục B](../docs/volume-1/appendices/B.md).

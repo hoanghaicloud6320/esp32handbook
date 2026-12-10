@@ -946,5 +946,23 @@
     "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino",
     "cache": ".audit/arduino/libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino",
     "sha256": "1b40f17944ba9b160bcb8f44cb543ca4927866816891acf5bdfe6044f5be60ba"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/sigmdel/supermini_esp32c3_sketches/213f383cbd7939d213e90e85b6332e887be8afba/images/pinout_top_big.png",
+    "url": "https://raw.githubusercontent.com/sigmdel/supermini_esp32c3_sketches/213f383cbd7939d213e90e85b6332e887be8afba/images/pinout_top_big.png",
+    "cache": ".audit/live/75e93d3e18595995",
+    "sha256": "bc450318f8c6bfdc385fe885e9a3577a1c8d8fff8301f64381bb73f6417a220c"
+  },
+  {
+    "source": "live https://projedefteri.com/img/esp32-s3-supermini-pinout-en.webp",
+    "url": "https://projedefteri.com/img/esp32-s3-supermini-pinout-en.webp",
+    "cache": ".audit/live/2468a2668ee36553",
+    "sha256": "877a4007b65bdab47780c751ad3ff08f714666f89ce631f0838ab4fe8b99df4c"
+  },
+  {
+    "source": "live https://projedefteri.com/img/esp32-s3-supermini-back-pads-en.webp",
+    "url": "https://projedefteri.com/img/esp32-s3-supermini-back-pads-en.webp",
+    "cache": ".audit/live/85db7205d6a27fce",
+    "sha256": "0d60c454c6a6d310420f96a061e83a685fd3769be3b3558ee2a8d321c337bf69"
   }
 ]
