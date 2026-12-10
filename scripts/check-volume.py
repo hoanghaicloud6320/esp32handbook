@@ -32,7 +32,7 @@ for p in chapters:
 links = 0
 for p in root.rglob("*.md"):
     rel = p.relative_to(root)
-    if rel.parts[0].startswith(".") or p.name == "PROJECT_SPEC.md":
+    if rel.parts[0].startswith(".") or rel.parts[0] in {"build", "dist"} or p.name == "PROJECT_SPEC.md":
         continue
     markdown = re.sub(r"```.*?```", "", p.read_text(encoding="utf-8"), flags=re.S)
     for url in re.findall(r"\[[^\]]*\]\(([^)]+)\)", markdown):

@@ -1,0 +1,48 @@
+@font-face {font-family:BookSerif;src:url("publishing/fonts/NotoSerif%5Bwdth,wght%5D.ttf")}
+@font-face {font-family:BookSans;src:url("publishing/fonts/NotoSans%5Bwdth,wght%5D.ttf")}
+@font-face {font-family:BookMono;src:url("publishing/fonts/JetBrainsMono%5Bwght%5D.ttf")}
+@font-face {font-family:BookMono;src:url("publishing/fonts/JetBrainsMono-Italic%5Bwght%5D.ttf");font-style:italic}
+@page {size:A4; margin:20mm 17mm 20mm 28mm; font:9pt BookSans; color:#494949;
+ @top-right {content:string(chapter);vertical-align:bottom;padding-bottom:4mm}
+ @bottom-right {content:counter(page)} }
+@page:left {margin-right:28mm;margin-left:17mm; @top-right {content:none} @bottom-right {content:none} @top-left {content:string(chapter);vertical-align:bottom;padding-bottom:4mm} @bottom-left {content:counter(page)} }
+@page:first {@top-right {content:none} @bottom-right {content:none}}
+* {box-sizing:border-box}
+body {margin:0;font:11pt/1.15 BookSerif,serif;color:#161616;overflow-wrap:anywhere}
+section,nav {break-before:page}
+p {margin:0 0 4pt;widows:2;orphans:2}
+h1,h2,h3,h4,.edition,.brand,.subtitle,.part,.toc,.bib,.index {font-family:BookSans,sans-serif}
+h1 {font-size:22pt;line-height:1.08;border-top:1.4pt solid;padding-top:8pt;margin:0 0 11pt;string-set:chapter content()}
+h2,h3,h4,.part {break-after:avoid}
+h2 {font-size:14pt;margin:8pt 0 3pt}
+h3,h4 {font-size:11pt;margin:8pt 0 3pt}
+.cover {font-family:BookSans; padding-top:13mm}
+.edition,.part {font-size:10pt;font-weight:bold;letter-spacing:.7pt}
+.brand {font-size:78pt;font-weight:bold;letter-spacing:-4pt;margin:49mm 0 0;border-top:2pt solid}
+.subtitle {font-size:25pt;font-weight:bold;letter-spacing:.6pt}
+.part {margin:0 0 5pt;font-size:9pt;color:#555}
+code,pre {font:9.5pt/1.18 BookMono,monospace;font-variant-ligatures:none}
+pre {white-space:pre-wrap;background:#f2f2f2;padding:6pt 8pt;border-left:1.4pt solid #888;margin:6pt 0}
+.short,figure,tr {break-inside:avoid}
+pre .k,pre .kt,pre .kr {font-weight:bold}
+pre .c1,pre .cm {color:#444;font-style:italic}
+table {width:100%;border-collapse:collapse;font-size:9.5pt;margin:5pt 0 8pt}
+th,td {border-bottom:.35pt solid #aaa;padding:3pt;text-align:left;vertical-align:top}
+th {background:#ededed;font-family:BookSans}
+figure {margin:8pt 0} img {width:100%;height:auto;display:block} figcaption {font:9pt BookSans;margin-top:4pt}
+a {color:inherit;text-decoration:none}
+sup {font:7.5pt BookSans;vertical-align:super}
+.page-ref::after {content:" (tr. " target-counter(attr(href),page) ")"}
+.toc a {display:block}.toc a::after {content:leader('.') target-counter(attr(href),page)}
+.toc .major {font-weight:bold;margin-top:5pt;break-after:avoid}
+.toc .minor {font-size:9pt;margin-left:12pt}
+.bib p,.index p {font-size:9.5pt;break-inside:avoid}
+.index {columns:2;column-gap:7mm}
+.index h2 {column-span:none}
+
+* {font-feature-settings:"ccmp" 0, "locl" 0, "liga" 0}
+.index p {margin-bottom:2.5pt} section h2 {margin:6pt 0 3pt} section p {margin-bottom:3pt} .evidence {font-size:9.5pt}
+/* Keep the compact RMT comparison and its source notes on the chapter page. */
+section:has(> #doc-14) h2 {margin:4pt 0 2pt}
+section:has(> #doc-14) p {margin-bottom:2pt}
+section:has(> #doc-14) td,section:has(> #doc-14) th {padding:2pt}
