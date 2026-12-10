@@ -1,0 +1,8 @@
+.audit/
+.tree.json
+.pio/
+.pio-core/
+.venv/
+.vscode/
+__pycache__/
+credentials.h

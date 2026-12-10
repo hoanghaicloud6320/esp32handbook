@@ -1,0 +1,6 @@
+# Gate 0 · kiểm tra baseline
+
+Hai đầu vào là bản đặc tả và bản mở rộng có FINAL OVERRIDE. Đã giữ nguyên bản mở rộng. Không tìm thấy dự án firmware hoặc bằng chứng PCB trong thư mục đầu vào. Ba release tag tồn tại. platform.json tách framework Arduino khỏi ESP-IDF standalone. platform.py chọn riêng gói libs theo MCU khi frameworks bằng danh sách Arduino. Registry công bố đúng phiên bản framework và cả ba gói libs. Quyết định khóa nhánh chính thức được đề xuất. Không dùng fork.
+
+Bằng chứng chi tiết nằm trong [manifest](../VERSION_MANIFEST.md) và [danh mục đã truy xuất](../references/source-evidence.json). Script tải header, tệp triển khai, metadata và tài liệu phần cứng vào cache cục bộ, không cài toolchain. Gate 1 dựng nền tảng và chân. Gate 2–6 lần lượt soạn core, peripheral, hệ điều hành, mạng, kiến trúc. Gate 7 đối chiếu mã, liên kết, phụ lục và giới hạn.
+Truy vấn một phần archive để đọc flags của SDK không lấy được nội dung (HTTP 403 từ mirror registry, HTTP 501 cho truy vấn range của release asset). Platform/package metadata và các source tag đọc được. Vì vậy compiler và thư viện đã được xác định theo manifest; chuẩn C/C++ thực tế ở dòng lệnh biên dịch và sdkconfig cuối vẫn UNVERIFIED.

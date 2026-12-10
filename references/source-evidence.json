@@ -1,0 +1,950 @@
+[
+  {
+    "source": "pio platform.json",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/platform.json",
+    "cache": ".audit/pio/platform.json",
+    "sha256": "cf226062f4945000873c5429ac53c668245d89004855c66936b398454a3705a3"
+  },
+  {
+    "source": "pio platform.py",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/platform.py",
+    "cache": ".audit/pio/platform.py",
+    "sha256": "e3bbf110023cda258baaa40f5f698986121c892193635f3026334e286a860098"
+  },
+  {
+    "source": "pio builder/frameworks/arduino.py",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/builder/frameworks/arduino.py",
+    "cache": ".audit/pio/builder/frameworks/arduino.py",
+    "sha256": "ee204268a3e3afe4bf43d5f4a18e43b47195b9ed7502a099e2163269ee6b6e24"
+  },
+  {
+    "source": "pio builder/main.py",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/builder/main.py",
+    "cache": ".audit/pio/builder/main.py",
+    "sha256": "cb9f5e7f6387a1b69d3b234eba937304c65645960c873584f04aa9615709546f"
+  },
+  {
+    "source": "pio boards/esp32dev.json",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/boards/esp32dev.json",
+    "cache": ".audit/pio/boards/esp32dev.json",
+    "sha256": "af059ec23523785cd984205bd6f4e3deb0975fd2067faf8539b1d709ad9bf85b"
+  },
+  {
+    "source": "pio boards/esp32-s3-devkitc-1.json",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/boards/esp32-s3-devkitc-1.json",
+    "cache": ".audit/pio/boards/esp32-s3-devkitc-1.json",
+    "sha256": "f6fb1e46c45c4c1b79471fe4cff799e548bc4ef95f0bf00a8335a7d5ac477767"
+  },
+  {
+    "source": "pio boards/esp32-c3-devkitm-1.json",
+    "url": "https://raw.githubusercontent.com/platformio/platform-espressif32/v9.0.0/boards/esp32-c3-devkitm-1.json",
+    "cache": ".audit/pio/boards/esp32-c3-devkitm-1.json",
+    "sha256": "d268b6a8e6531d41d42648329066da0bce9c082728346f65b949c8ff8ec9b2ec"
+  },
+  {
+    "source": "arduino boards.txt",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/boards.txt",
+    "cache": ".audit/arduino/boards.txt",
+    "sha256": "7f62b00b5ff7a410ef83bc893052cab02e73c7438dbfa53da8d5e0b19a77840c"
+  },
+  {
+    "source": "arduino package.json",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/package.json",
+    "cache": ".audit/arduino/package.json",
+    "sha256": "176b635001777ebb0d6fc39b0d113fb02c8635c1c14d4af46c2771d410a3488e"
+  },
+  {
+    "source": "arduino platform.txt",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/platform.txt",
+    "cache": ".audit/arduino/platform.txt",
+    "sha256": "5eab10809171b4637db95e58a21fecc2a9b24cbf96a0b74f2b97595b7ba1373d"
+  },
+  {
+    "source": "arduino cores/esp32/main.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/main.cpp",
+    "cache": ".audit/arduino/cores/esp32/main.cpp",
+    "sha256": "4835cf83a9a99063ba6dd3c76554c7bbc7e859fd621803fea811f767619d3fd9"
+  },
+  {
+    "source": "arduino cores/esp32/Arduino.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/Arduino.h",
+    "cache": ".audit/arduino/cores/esp32/Arduino.h",
+    "sha256": "4f2231bcd14bf14c1bfbb667c10a06484a336217974ae76c7f15dc5507a406d4"
+  },
+  {
+    "source": "arduino cores/esp32/Esp.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/Esp.h",
+    "cache": ".audit/arduino/cores/esp32/Esp.h",
+    "sha256": "dfede336e17bbd476b2941c621012192ad69813962f13ae046703657801dc19c"
+  },
+  {
+    "source": "arduino cores/esp32/Esp.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/Esp.cpp",
+    "cache": ".audit/arduino/cores/esp32/Esp.cpp",
+    "sha256": "17304a93784d5f62aa231df6112a255196d847099a0101bab32f77d6b756bb3e"
+  },
+  {
+    "source": "arduino cores/esp32/HardwareSerial.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/HardwareSerial.h",
+    "cache": ".audit/arduino/cores/esp32/HardwareSerial.h",
+    "sha256": "b163bbfcf13ea24d71113ead80882c9659613206083ef51c05ee259e00adb828"
+  },
+  {
+    "source": "arduino cores/esp32/HardwareSerial.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/HardwareSerial.cpp",
+    "cache": ".audit/arduino/cores/esp32/HardwareSerial.cpp",
+    "sha256": "1cf85f6a8736253e0babab98ba653d1884acfa4f8d2193c598ec9bc8d0548ab6"
+  },
+  {
+    "source": "arduino cores/esp32/USB.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USB.h",
+    "cache": ".audit/arduino/cores/esp32/USB.h",
+    "sha256": "943c0c8d1f84909fabbc2aa9abc5cb86b141b0beeaa53bafabcef3b1145394cd"
+  },
+  {
+    "source": "arduino cores/esp32/USBCDC.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USBCDC.h",
+    "cache": ".audit/arduino/cores/esp32/USBCDC.h",
+    "sha256": "fd63ae12489684d2fa2a9584d73360936af379b075bffba635fe8f39e28d5880"
+  },
+  {
+    "source": "arduino cores/esp32/USBMSC.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USBMSC.h",
+    "cache": ".audit/arduino/cores/esp32/USBMSC.h",
+    "sha256": "c1bd242dff09564eb3c22eea162167235d6c5e160ff3f2b6c169110eb5987bde"
+  },
+  {
+    "source": "arduino cores/esp32/USB.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USB.cpp",
+    "cache": ".audit/arduino/cores/esp32/USB.cpp",
+    "sha256": "984d14d2819235bc1f523856668d8c8cc8c989592c969b8fa03dccb98ba5a33e"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-misc.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-misc.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-misc.c",
+    "sha256": "c9475a348899cd3c1771823bcaf6e666c7b3f430ebb7cc9a940a0debbdbf5f30"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal.h",
+    "sha256": "59b31c219a2edacc0442f0392247d1e199f740785097f14b83972191618a14e9"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-gpio.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-gpio.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-gpio.c",
+    "sha256": "4eff53bc46e6e8ae3bc32e1406410e03f4198ee41e9fedba8d7ec0f1b42c03ac"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-gpio.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-gpio.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-gpio.h",
+    "sha256": "b37c923fa5e26e978c44b8c6fa1ed34c794cf77ae004f99afb6869f4330dcc77"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-adc.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-adc.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-adc.c",
+    "sha256": "2917fb8aa9571a501c92b7b598546ec784bcbc0665de29af9bc70246bea7fe0a"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-adc.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-adc.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-adc.h",
+    "sha256": "b54d9ea2dbbe69a9834312d80a2f1dd708ad3d2a98c5d40ca36848eb8d27e3c6"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-dac.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-dac.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-dac.c",
+    "sha256": "3af34c32fa3a072b754368b87d5ee8ca482a0d55d0400266884cc08017725753"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-dac.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-dac.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-dac.h",
+    "sha256": "fb0aff923d5ffb9531c0c243d124423eeffa9b00fab8f4924e41251ea21d8aa3"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-ledc.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-ledc.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-ledc.c",
+    "sha256": "43423b1c415725d3349ed3edc4277e881d66ce0ee02e6ab40d5e69f8885ab64c"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-ledc.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-ledc.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-ledc.h",
+    "sha256": "1b574ba9ea97f69a957e2737b6697a44a4a896d0399d67746226cc3771515fbd"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-timer.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-timer.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-timer.c",
+    "sha256": "51e295dad45f8e3872e2fdc1d44ab169c50bf34d77dff6bd805fb55bde5e256e"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-timer.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-timer.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-timer.h",
+    "sha256": "76cf9cf80e9a994213a7cc864ffde4637dcaaa7703debd1c71d2d9bbe19808de"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-rmt.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-rmt.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-rmt.c",
+    "sha256": "90124d6b9640d977637939fb9d3f892c371a2e2db07019540696b82b2e85d6d9"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-rmt.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-rmt.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-rmt.h",
+    "sha256": "0c2b12047c4af02f9c305a75f3bd35fef6a041e89d336fd18b58f093d1d29b88"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-touch.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-touch.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-touch.c",
+    "sha256": "668ab5c12ba9abf1415436bc80e2fe40e330fcf32ebba42df5f278e3b80c30fd"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-touch.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-touch.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-touch.h",
+    "sha256": "bf9dc19efd51ae0289e72aff55aaf16462522aea8bbbea126f18bfff4e10bad0"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-psram.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-psram.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-psram.c",
+    "sha256": "f81d82cfd6f1723284e494cddd5a37db2ac47c538a9473514d6105c4a942c624"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-psram.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-psram.h",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-psram.h",
+    "sha256": "06f090d6f1f1bb5068af8a6196eef3fc112542263bed6a83d92e0bb0e72f7bd9"
+  },
+  {
+    "source": "arduino variants/esp32/pins_arduino.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/variants/esp32/pins_arduino.h",
+    "cache": ".audit/arduino/variants/esp32/pins_arduino.h",
+    "sha256": "4468b01f68155d1f5c8144c336ff1a702adfcd216e90528e52008f32d259cfd2"
+  },
+  {
+    "source": "arduino variants/esp32s3/pins_arduino.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/variants/esp32s3/pins_arduino.h",
+    "cache": ".audit/arduino/variants/esp32s3/pins_arduino.h",
+    "sha256": "fe230e638996db32a1e4ea8a3ea43a7ed1b3197070898b8b5a0adbbf8eeb2c5d"
+  },
+  {
+    "source": "arduino variants/esp32c3/pins_arduino.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/variants/esp32c3/pins_arduino.h",
+    "cache": ".audit/arduino/variants/esp32c3/pins_arduino.h",
+    "sha256": "d8d56d687a293fa3a63a9f4ef1cd8f1eb2d9ff8f69424e60c37291e0f6eff7e0"
+  },
+  {
+    "source": "arduino libraries/Wire/src/Wire.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Wire/src/Wire.h",
+    "cache": ".audit/arduino/libraries/Wire/src/Wire.h",
+    "sha256": "1c40bc33f95f3feb118b22376b41394b8c7abdd96dbfaf8a517bec8f86f5fcbc"
+  },
+  {
+    "source": "arduino libraries/Wire/src/Wire.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Wire/src/Wire.cpp",
+    "cache": ".audit/arduino/libraries/Wire/src/Wire.cpp",
+    "sha256": "6018a5e4c8228cacdf7596a82679a1340a0f178f50f3f2a332dcee7553a09fce"
+  },
+  {
+    "source": "arduino libraries/SPI/src/SPI.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/SPI/src/SPI.h",
+    "cache": ".audit/arduino/libraries/SPI/src/SPI.h",
+    "sha256": "4fdfa675a719087981d67cfa8d6c1719e17386121dd859b28114cca459f892df"
+  },
+  {
+    "source": "arduino libraries/SPI/src/SPI.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/SPI/src/SPI.cpp",
+    "cache": ".audit/arduino/libraries/SPI/src/SPI.cpp",
+    "sha256": "56bd839008c808f34defc2af715b76810f54f844c0643a6fbc9f2d8f3bda00a8"
+  },
+  {
+    "source": "arduino libraries/ESP_I2S/src/ESP_I2S.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/ESP_I2S/src/ESP_I2S.h",
+    "cache": ".audit/arduino/libraries/ESP_I2S/src/ESP_I2S.h",
+    "sha256": "d55573e98ff8dd93904ab37f44b8b9f12ff30ef6320140936c4327c800ad7893"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFi.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFi.h",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFi.h",
+    "sha256": "67942f9b0a1a6b731387c0306df71260829556a4236b2b4411a06c04efd486be"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFiSTA.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFiSTA.h",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFiSTA.h",
+    "sha256": "ca27fa5591b7bebd2bcdab9cb98e616dfd9fdcc74c5a91faffa35c67e57082b5"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFiSTA.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFiSTA.cpp",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFiSTA.cpp",
+    "sha256": "ae665d9b0469c58017ad193a47bf2e2409acc69e955f409e156ae5896201497f"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFiGeneric.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFiGeneric.h",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFiGeneric.h",
+    "sha256": "572642d0db0d02b574dacb49c2033ea17390d4ac54207a58427303dfc95ee8d0"
+  },
+  {
+    "source": "arduino libraries/Network/src/NetworkEvents.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Network/src/NetworkEvents.h",
+    "cache": ".audit/arduino/libraries/Network/src/NetworkEvents.h",
+    "sha256": "a724ad9f1c4e4034f616e99205489b87f58bdbd8e305735bc5c671e3b46819fb"
+  },
+  {
+    "source": "arduino libraries/BluetoothSerial/src/BluetoothSerial.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BluetoothSerial/src/BluetoothSerial.h",
+    "cache": ".audit/arduino/libraries/BluetoothSerial/src/BluetoothSerial.h",
+    "sha256": "1b58deff0d1d36e2edb1784153578e46e66007f289523179f594bd3df093365d"
+  },
+  {
+    "source": "arduino libraries/Preferences/src/Preferences.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Preferences/src/Preferences.h",
+    "cache": ".audit/arduino/libraries/Preferences/src/Preferences.h",
+    "sha256": "19e2f859e3cf6831fede3a2dab3623cdd38732bae36a28f55fc95b6fd5f92ca7"
+  },
+  {
+    "source": "arduino libraries/Preferences/src/Preferences.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Preferences/src/Preferences.cpp",
+    "cache": ".audit/arduino/libraries/Preferences/src/Preferences.cpp",
+    "sha256": "1d482b3104a29b3c993d2094944fe3f010ea177e6f93c81bd2a63085d7d7e848"
+  },
+  {
+    "source": "arduino libraries/FS/src/FS.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/FS/src/FS.h",
+    "cache": ".audit/arduino/libraries/FS/src/FS.h",
+    "sha256": "b0f42cd30763dbcd70d1a465f407a8b257749459b8169f603d92df4a8ef9100f"
+  },
+  {
+    "source": "arduino libraries/LittleFS/src/LittleFS.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/LittleFS/src/LittleFS.h",
+    "cache": ".audit/arduino/libraries/LittleFS/src/LittleFS.h",
+    "sha256": "394d3cf42f869417e247d26c6dff7cff59a26d4393d7a183a801fc6c949f18ae"
+  },
+  {
+    "source": "arduino libraries/SD/src/SD.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/SD/src/SD.h",
+    "cache": ".audit/arduino/libraries/SD/src/SD.h",
+    "sha256": "191d3051c5d8281986ce6a94da9c2291ab4ba365c6d35679720e5f854dd3de1f"
+  },
+  {
+    "source": "arduino libraries/SD_MMC/src/SD_MMC.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/SD_MMC/src/SD_MMC.h",
+    "cache": ".audit/arduino/libraries/SD_MMC/src/SD_MMC.h",
+    "sha256": "5fae3c8fed18112d426dd89ff406d2afe491c2a390b9cb0197b4ea0a0d856479"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostHID.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostHID.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostHID.h",
+    "sha256": "b37acb811ab963554b9c9918fffe181a4c99c42e54c687d17e8729a0abde26aa"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostMSC.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostMSC.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostMSC.h",
+    "sha256": "df1ec7abb680e487c448bbd30975747876bc5db0cb2b57aad68449d715ad35bb"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostSerial.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostSerial.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostSerial.h",
+    "sha256": "196d3d1e6a2f8f73cf2b2d7eb3b95ac21f62c625b9a0185d69053ca39a73a1ca"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHIDKeyboard.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHIDKeyboard.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHIDKeyboard.h",
+    "sha256": "3ce48005a49989925f275501bffbfe2ab2e953498839df9f14fcdb7413893aa3"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHIDMouse.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHIDMouse.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHIDMouse.h",
+    "sha256": "d7aa3e3b0d8d05a21185a70ad5680f2ea29be24ca2175f0db41e7719dd825de7"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHIDGamepad.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHIDGamepad.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHIDGamepad.h",
+    "sha256": "cadd087bee00976303cc1d9629167310c802e3df497c7a9907fd6282d81b1335"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBVendor.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBVendor.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBVendor.h",
+    "sha256": "3176f1c99aeb9463b6224e10e407aad7c634651ff9a29a4a4de45481e6c9dd95"
+  },
+  {
+    "source": "arduino tools/partitions/default.csv",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/tools/partitions/default.csv",
+    "cache": ".audit/arduino/tools/partitions/default.csv",
+    "sha256": "2683fd26b661bc909dcb8a9f05723d36c4000f9396995941a278fda409b753f7"
+  },
+  {
+    "source": "arduino tools/partitions/default_16MB.csv",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/tools/partitions/default_16MB.csv",
+    "cache": ".audit/arduino/tools/partitions/default_16MB.csv",
+    "sha256": "8eab8ddac3fe3b14ab1f5b3a108b8982ac7a6851d7e3e28d1848d37f9a62d2ed"
+  },
+  {
+    "source": "idf .gitmodules",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/.gitmodules",
+    "cache": ".audit/idf/.gitmodules",
+    "sha256": "7cba776b6494272183f07325c5e07e864b6c118949edf303769165b49da8e74f"
+  },
+  {
+    "source": "idf components/soc/esp32/include/soc/soc_caps.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/soc/esp32/include/soc/soc_caps.h",
+    "cache": ".audit/idf/components/soc/esp32/include/soc/soc_caps.h",
+    "sha256": "cd01273b44fda2010a07dc3a6ccfca79942808eaec8b4c457549b43c0341b2d8"
+  },
+  {
+    "source": "idf components/soc/esp32s3/include/soc/soc_caps.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/soc/esp32s3/include/soc/soc_caps.h",
+    "cache": ".audit/idf/components/soc/esp32s3/include/soc/soc_caps.h",
+    "sha256": "843a2ae552eef850442bc748fcf3f807626b25d34eada462805bc24f827ba96e"
+  },
+  {
+    "source": "idf components/soc/esp32c3/include/soc/soc_caps.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/soc/esp32c3/include/soc/soc_caps.h",
+    "cache": ".audit/idf/components/soc/esp32c3/include/soc/soc_caps.h",
+    "sha256": "98501450904a4a3a6d0eb3bc8916445d708da26dfd99b9146365b3c440dc4d28"
+  },
+  {
+    "source": "idf components/esp_hw_support/include/esp_sleep.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_hw_support/include/esp_sleep.h",
+    "cache": ".audit/idf/components/esp_hw_support/include/esp_sleep.h",
+    "sha256": "2392864aa610541a74e22bcb6500cb460a525876664a0473c36551e545609271"
+  },
+  {
+    "source": "idf components/heap/include/esp_heap_caps.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/heap/include/esp_heap_caps.h",
+    "cache": ".audit/idf/components/heap/include/esp_heap_caps.h",
+    "sha256": "926eb9eada9d675c0302b34e2ed6c4977a9267963dca39e50550ee90efadad97"
+  },
+  {
+    "source": "idf components/esp_system/include/esp_system.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_system/include/esp_system.h",
+    "cache": ".audit/idf/components/esp_system/include/esp_system.h",
+    "sha256": "d29fb527ae8bfd21376799aacf33241fab8084caceca417529b8cffe9c6ce7b4"
+  },
+  {
+    "source": "idf components/esp_driver_pcnt/include/driver/pulse_cnt.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_pcnt/include/driver/pulse_cnt.h",
+    "cache": ".audit/idf/components/esp_driver_pcnt/include/driver/pulse_cnt.h",
+    "sha256": "83c5bb6352ae550a633549d73501b9d2c16df0b231870cd97349095c0db5fbc7"
+  },
+  {
+    "source": "idf components/esp_driver_mcpwm/include/driver/mcpwm_prelude.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_mcpwm/include/driver/mcpwm_prelude.h",
+    "cache": ".audit/idf/components/esp_driver_mcpwm/include/driver/mcpwm_prelude.h",
+    "sha256": "a252a1d8eb0860df267b365754ceee44d0f90babe7a3e5c6ce4af3f9ddb2154a"
+  },
+  {
+    "source": "idf components/esp_driver_twai/include/esp_twai.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_twai/include/esp_twai.h",
+    "cache": ".audit/idf/components/esp_driver_twai/include/esp_twai.h",
+    "sha256": "e398f2150ee25330b6dbf85c5dbde6fda18dce2fd70ccbe19087eb03aaee5989"
+  },
+  {
+    "source": "idf components/esp_driver_twai/include/esp_twai_onchip.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_twai/include/esp_twai_onchip.h",
+    "cache": ".audit/idf/components/esp_driver_twai/include/esp_twai_onchip.h",
+    "sha256": "2bc2f69a2861d6669e38a4d0e5c8bc26629b317471329a1d1efd878ace0932bc"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/task.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/task.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h",
+    "sha256": "34fa5db62cfcb5b0007d3a3b79eabd4217554f8f8201f7f43dac68592fe0fb04"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/queue.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h",
+    "sha256": "55d69a2a06167b9775e64cc5a5cbf0335e9b49ca961e50ca563b262f3208c3c2"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h",
+    "sha256": "677a4be50d694714d1b0304d5858a976fb4556e80f7f87fb79a9b2bf7fcbc6f6"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h",
+    "sha256": "2d4c0702ca0c34d74760785830081de20e8cd7dd59e4cf7e970eed1f0610aa71"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h",
+    "sha256": "5d8a7d08279f053d075ee81ac3d8c90a8b41b34534cdf360e8dc68a2df0bdbe8"
+  },
+  {
+    "source": "idf components/freertos/FreeRTOS-Kernel/include/freertos/timers.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h",
+    "cache": ".audit/idf/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h",
+    "sha256": "2f83045657b7cc0c8f3cfa1453b1c37fe0a1e1555bee5b08502afdf0d59c4200"
+  },
+  {
+    "source": "live https://pypi.org/pypi/platformio/6.2.0/json",
+    "url": "https://pypi.org/pypi/platformio/6.2.0/json",
+    "cache": ".audit/live/f90448d3cde5495c",
+    "sha256": "3ccdb86b7657d78871b77b51796bbec1bed7154848a92ee0bfb575b2aa6d86cd"
+  },
+  {
+    "source": "live https://api.registry.platformio.org/v3/packages/platformio/platform/espressif32",
+    "url": "https://api.registry.platformio.org/v3/packages/platformio/platform/espressif32",
+    "cache": ".audit/live/269f3871a912be3b",
+    "sha256": "bf1955acc4c5c273eb90295ef0203b32369337307a0e1a6d8856e27bbb0560dd"
+  },
+  {
+    "source": "live https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32",
+    "url": "https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32",
+    "cache": ".audit/live/6fabc26b4f4d8751",
+    "sha256": "868a4da41bb1533a7b7e416d28359a93b6d46afe0e8ab5a2bdb27bc53c03791e"
+  },
+  {
+    "source": "live https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32-libs",
+    "url": "https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32-libs",
+    "cache": ".audit/live/7a4aa975e27cf8a4",
+    "sha256": "356f53ff3299d653833e34a638e77e19edb06eef3eb39767343ed7e6cf5dba31"
+  },
+  {
+    "source": "live https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32s3-libs",
+    "url": "https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32s3-libs",
+    "cache": ".audit/live/f8b52111a28f3712",
+    "sha256": "708ebdf28226b0eb09d2594d03e248927bdca12452388b7abb4c65f795ced0ee"
+  },
+  {
+    "source": "live https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32c3-libs",
+    "url": "https://api.registry.platformio.org/v3/packages/platformio/tool/framework-arduinoespressif32-esp32c3-libs",
+    "cache": ".audit/live/909432c8ee82ac1d",
+    "sha256": "6460eec131588bdd900e202e0d92f05ec42076a7e94930f31dd0980efa44c180"
+  },
+  {
+    "source": "live https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf",
+    "cache": ".audit/live/21953a2fcd33cfb4",
+    "sha256": "a7917e6b47528c9dcab06837a49d452e582751335797db879f1cf2d17cd29adf"
+  },
+  {
+    "source": "live https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+    "cache": ".audit/live/56713ff423568143",
+    "sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+  },
+  {
+    "source": "live https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf",
+    "cache": ".audit/live/7b031b8255f456e5",
+    "sha256": "fede706c39ce663c861136724ffe32dff3f1407fa7f2dac18bbd0d21f0634205"
+  },
+  {
+    "source": "live https://api.github.com/repos/espressif/esp-idf/contents/components/lwip?ref=v6.1.1",
+    "url": "https://api.github.com/repos/espressif/esp-idf/contents/components/lwip?ref=v6.1.1",
+    "cache": ".audit/live/ede593a3c9c8ce14",
+    "sha256": "08d962ab5e48f51e7a29b4e54c99f66e575b70c165b8e88897cfe9156319a10e"
+  },
+  {
+    "source": "live https://api.github.com/repos/espressif/esp-idf/contents/components/freertos?ref=v6.1.1",
+    "url": "https://api.github.com/repos/espressif/esp-idf/contents/components/freertos?ref=v6.1.1",
+    "cache": ".audit/live/274cbf437f74a4b6",
+    "sha256": "a5083e9d60b88f0ab21cdf19890b550c7b67b0f568e5c82849542fa6731e92f6"
+  },
+  {
+    "source": "arduino libraries/BLE/src/BLE.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/BLE.h",
+    "cache": ".audit/arduino/libraries/BLE/src/BLE.h",
+    "sha256": "b054bad404cf0ffc99c54b718bc6198b4781b97d6ce4dca747d3b6798bec0c74"
+  },
+  {
+    "source": "arduino libraries/BLE/src/gatt/BLECharacteristic.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/gatt/BLECharacteristic.h",
+    "cache": ".audit/arduino/libraries/BLE/src/gatt/BLECharacteristic.h",
+    "sha256": "04a02d436c98b73481051e2cc98ad225c56bed28c4b2020b421d538ff63a0399"
+  },
+  {
+    "source": "arduino libraries/BLE/examples/Server/Server.ino",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/examples/Server/Server.ino",
+    "cache": ".audit/arduino/libraries/BLE/examples/Server/Server.ino",
+    "sha256": "a621008de5d7bcd672d61ed3e32f5a826923921e2ca83d5796352d50a4db3524"
+  },
+  {
+    "source": "arduino libraries/ESP32/examples/TWAI/TWAItransmit/TWAItransmit.ino",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/ESP32/examples/TWAI/TWAItransmit/TWAItransmit.ino",
+    "cache": ".audit/arduino/libraries/ESP32/examples/TWAI/TWAItransmit/TWAItransmit.ino",
+    "sha256": "b29e23f1e490a990d1bb4663ab1c771060e2790665138acb22b782fd58b80365"
+  },
+  {
+    "source": "arduino cores/esp32/esp_arduino_version.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp_arduino_version.h",
+    "cache": ".audit/arduino/cores/esp32/esp_arduino_version.h",
+    "sha256": "22780aa79f935486afbc2eed707769a582345451b28d10afc342dd0cc2a90749"
+  },
+  {
+    "source": "arduino cores/esp32/USBHost.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USBHost.h",
+    "cache": ".audit/arduino/cores/esp32/USBHost.h",
+    "sha256": "01c255dbba54b63e67e3f8944b044bf92143f0a0ee941e897cbdceb84fed3de0"
+  },
+  {
+    "source": "idf components/esp_system/include/esp_task_wdt.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_system/include/esp_task_wdt.h",
+    "cache": ".audit/idf/components/esp_system/include/esp_task_wdt.h",
+    "sha256": "a5c22abf8b35a4d85a81e2df163c0dbb5e0c596085e5c450e3ad869520ef040e"
+  },
+  {
+    "source": "idf components/esp_timer/include/esp_timer.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_timer/include/esp_timer.h",
+    "cache": ".audit/idf/components/esp_timer/include/esp_timer.h",
+    "sha256": "1a74ad679fdb9ad2ba78b5c4a30ced83fa87d1ac9cc77162f5687b2039ea742b"
+  },
+  {
+    "source": "idf components/esp_driver_mcpwm/include/driver/mcpwm_timer.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_mcpwm/include/driver/mcpwm_timer.h",
+    "cache": ".audit/idf/components/esp_driver_mcpwm/include/driver/mcpwm_timer.h",
+    "sha256": "325855370e849789da0d6fbcb94c020eb115e2ebb8ced7e947c6fdfcd976f64e"
+  },
+  {
+    "source": "idf components/esp_driver_mcpwm/include/driver/mcpwm_cmpr.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_mcpwm/include/driver/mcpwm_cmpr.h",
+    "cache": ".audit/idf/components/esp_driver_mcpwm/include/driver/mcpwm_cmpr.h",
+    "sha256": "067f2821792aef81cb7e14fd93ae49c76d03de02c8953fcba084df03a1688806"
+  },
+  {
+    "source": "idf components/esp_driver_mcpwm/include/driver/mcpwm_gen.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_mcpwm/include/driver/mcpwm_gen.h",
+    "cache": ".audit/idf/components/esp_driver_mcpwm/include/driver/mcpwm_gen.h",
+    "sha256": "833a8ebca17d79e1a1552f381ac0ec7d4eb06734d45740700cef9069137992a2"
+  },
+  {
+    "source": "idf components/freertos/esp_additions/include/freertos/idf_additions.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/freertos/esp_additions/include/freertos/idf_additions.h",
+    "cache": ".audit/idf/components/freertos/esp_additions/include/freertos/idf_additions.h",
+    "sha256": "a91e2c2542e056ac7bacc3ca8f05c6caa49b07fb031e169199e470a15ac6e3f4"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/sockets.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/sockets.h",
+    "cache": ".audit/live/63f15665fe61a902",
+    "sha256": "cd8af60d7acd3158103cd2b141884cecea79d4011daaa6c9e3f987bb21f8ad84"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/netdb.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/netdb.h",
+    "cache": ".audit/live/0ab73cd3a15408fe",
+    "sha256": "582518497fefd57cd1d227947965c71b1dc16846add471af0fddfbb461c7aca0"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/api/sockets.c",
+    "url": "https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/api/sockets.c",
+    "cache": ".audit/live/6c880c8a8456ead9",
+    "sha256": "861822d05ac60f68228279036a966c26acb1282b8f2f7bd0c4672129c7fd74a4"
+  },
+  {
+    "source": "live https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+    "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+    "cache": ".audit/live/adda88ba1e2e57ac",
+    "sha256": "bf6a8f823d24eeb6a12e2b979750d3d4c2b4b9135bfe01ff66bb500b800e215e"
+  },
+  {
+    "source": "live https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+    "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+    "cache": ".audit/live/ecd2d2b28e84eeb8",
+    "sha256": "c83c6820a4c4fda5f9c7423cf60bc08133ce930bc8035e89774a57761876b53f"
+  },
+  {
+    "source": "live https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+    "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+    "cache": ".audit/live/dcedb32a9fb36ee1",
+    "sha256": "539bd6ec3e0aa4371a14764ba4aa94e15c2530d8223e25261fb5ff013aa046a5"
+  },
+  {
+    "source": "idf docs/en/api-guides/lwip.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-guides/lwip.rst",
+    "cache": ".audit/idf/docs/en/api-guides/lwip.rst",
+    "sha256": "127b94de1f2e7b00b6452fb71ddfd6e84adca35111826a25cd3e540e0def0ddd"
+  },
+  {
+    "source": "idf docs/en/api-reference/system/freertos_idf.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/system/freertos_idf.rst",
+    "cache": ".audit/idf/docs/en/api-reference/system/freertos_idf.rst",
+    "sha256": "966904f13a6b5e87b17dbd8523d6a1bcd0260acec898fd8b6860ae8ebf3dac43"
+  },
+  {
+    "source": "idf docs/en/api-reference/system/sleep_modes.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/system/sleep_modes.rst",
+    "cache": ".audit/idf/docs/en/api-reference/system/sleep_modes.rst",
+    "sha256": "1cdad227a79163ae6f5be449956a4658e09e93277d94024a76cec1de5c891ecd"
+  },
+  {
+    "source": "idf docs/en/api-guides/jtag-debugging/index.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-guides/jtag-debugging/index.rst",
+    "cache": ".audit/idf/docs/en/api-guides/jtag-debugging/index.rst",
+    "sha256": "9d3430b04305b728c9ae12ec9880d8951e34e0b4299147917b67907075d86720"
+  },
+  {
+    "source": "idf components/lwip/port/include/lwipopts.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/lwip/port/include/lwipopts.h",
+    "cache": ".audit/idf/components/lwip/port/include/lwipopts.h",
+    "sha256": "5b5087d5c70de25c5c3be352ce4008344cf5d2e8b502a53234009d6ec603cc32"
+  },
+  {
+    "source": "live https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-select",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-select",
+    "cache": ".audit/live/9a11b4a16753177f",
+    "sha256": "a406026626b34cc6263d983296e0d084dbc21e757481d9fe84d481f7c35ab7dc"
+  },
+  {
+    "source": "live https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports",
+    "cache": ".audit/live/d06095b2399b95d0",
+    "sha256": "343c19bdd7678bd832fc473a1f6fb5c8a1ad4904ab386a6eaebccdd54497a849"
+  },
+  {
+    "source": "live https://man7.org/linux/man-pages/man7/epoll.7.html",
+    "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+    "cache": ".audit/live/c225d5946a26f3a2",
+    "sha256": "bbc1eb5e9e5fe34342d6836ee6283f510cceedbf4ba55fc9b8d0557d52f9f14e"
+  },
+  {
+    "source": "live https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "cache": ".audit/live/dbdfd4ddc180acc1",
+    "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+  },
+  {
+    "source": "arduino libraries/BLE/src/types/BLEUUID.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/types/BLEUUID.h",
+    "cache": ".audit/arduino/libraries/BLE/src/types/BLEUUID.h",
+    "sha256": "c117421ba8f72a297b514c15e8303f60250add6e0ce8b79ca67469fdad76ead9"
+  },
+  {
+    "source": "arduino libraries/BLE/src/server/BLEServer.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/server/BLEServer.h",
+    "cache": ".audit/arduino/libraries/BLE/src/server/BLEServer.h",
+    "sha256": "6864cdc628d30ad9b3d3927ef1ec8ddc6ec4976af63eceb516727eba8ad04c7e"
+  },
+  {
+    "source": "arduino libraries/BLE/src/advertising/BLEAdvertising.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/advertising/BLEAdvertising.h",
+    "cache": ".audit/arduino/libraries/BLE/src/advertising/BLEAdvertising.h",
+    "sha256": "29e686b2f74f57505c4eef312afb4e745fb6edc370ce77a03e1ce68ea18ec41c"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFiAP.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFiAP.h",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFiAP.h",
+    "sha256": "15f1f66207e06fd17efe5e9b61b3f1a12a8dd7e495dca852bab00b7f8e2429e9"
+  },
+  {
+    "source": "arduino cores/esp32/BTStatus.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/BTStatus.h",
+    "cache": ".audit/arduino/cores/esp32/BTStatus.h",
+    "sha256": "14d96851991e657d86d4d68f090f5273079052a722bba8b20ee7737b2cdd1c86"
+  },
+  {
+    "source": "live https://www.rfc-editor.org/rfc/rfc9112.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc9112.txt",
+    "cache": ".audit/live/e9651466f3ac123c",
+    "sha256": "e4f426bac6206b67fdf9e0da826154f70588db2133a0a86b15cde4ff725d8937"
+  },
+  {
+    "source": "live https://www.rfc-editor.org/rfc/rfc8446.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc8446.txt",
+    "cache": ".audit/live/ca395fd37f0dc8bb",
+    "sha256": "47871bc8820a2c3b6ea89f061055577058862cf543686b82d10131239702b3bd"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/init.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-lwip/c6f2f878e7b0f86033214b85547d579be43351e3/src/include/lwip/init.h",
+    "cache": ".audit/live/7f8f281b9a746d7d",
+    "sha256": "0696eeb90c80b8e1e47c03a90de54f25a116c0a93a2c0e6118ad68d427eb365e"
+  },
+  {
+    "source": "idf docs/en/api-reference/peripherals/gpio.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/peripherals/gpio.rst",
+    "cache": ".audit/idf/docs/en/api-reference/peripherals/gpio.rst",
+    "sha256": "22e98c6beecd66bbad413748dc75a5047df5141e20a47748be276eab2ed5ce6d"
+  },
+  {
+    "source": "idf docs/en/api-reference/system/mem_alloc.rst",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/system/mem_alloc.rst",
+    "cache": ".audit/idf/docs/en/api-reference/system/mem_alloc.rst",
+    "sha256": "cd79c74f6992e44b9f059e1f46ad19674d2226ad09e29ba06b44ed31b4f1d1b3"
+  },
+  {
+    "source": "idf components/esp_driver_mcpwm/include/driver/mcpwm_oper.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_driver_mcpwm/include/driver/mcpwm_oper.h",
+    "cache": ".audit/idf/components/esp_driver_mcpwm/include/driver/mcpwm_oper.h",
+    "sha256": "fb342c281a9c4161685dcb07142e1e612e0bbe3724f24385d8692c9253b39aab"
+  },
+  {
+    "source": "arduino libraries/BLE/src/gatt/BLEService.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/BLE/src/gatt/BLEService.h",
+    "cache": ".audit/arduino/libraries/BLE/src/gatt/BLEService.h",
+    "sha256": "4c48b314939dbc15d5ab3979638b94112315ccedf865008ff11a8ec9d1bef6f3"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostHIDKeyboard.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostHIDKeyboard.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostHIDKeyboard.h",
+    "sha256": "2fda5b0c22c80b29f5af2d06ab5992b7779a2aadcf82e780f63bd2d5ee0d66c4"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostHIDMouse.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostHIDMouse.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostHIDMouse.h",
+    "sha256": "a33456b785eec45429b0bd5264dc33b1bc7c06ee18c67a776348b1522c4f1c95"
+  },
+  {
+    "source": "arduino libraries/USB/src/USBHostHIDGamepad.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/src/USBHostHIDGamepad.h",
+    "cache": ".audit/arduino/libraries/USB/src/USBHostHIDGamepad.h",
+    "sha256": "a8f5abf832bdc6299fbd7d05fe1135273916d5fc0c8306fce486740580093d4a"
+  },
+  {
+    "source": "arduino cores/esp32/USBHost.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/USBHost.cpp",
+    "cache": ".audit/arduino/cores/esp32/USBHost.cpp",
+    "sha256": "5d86df02460d0705593ea033b3103b84c9e90017ec2f3689ac3f8a420b293567"
+  },
+  {
+    "source": "arduino cores/esp32/esp32-hal-periman.c",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/cores/esp32/esp32-hal-periman.c",
+    "cache": ".audit/arduino/cores/esp32/esp32-hal-periman.c",
+    "sha256": "a51cf2c839bad1d486cbf5560a8a6d0b9863c03e047a280fbe66a0c6404173af"
+  },
+  {
+    "source": "arduino libraries/WiFi/src/WiFiAP.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/WiFi/src/WiFiAP.cpp",
+    "cache": ".audit/arduino/libraries/WiFi/src/WiFiAP.cpp",
+    "sha256": "45ef0f92c3b7e258edd037d53356cef1957257e10ce5a082cb37f03f8ed799f0"
+  },
+  {
+    "source": "arduino libraries/Network/src/NetworkEvents.cpp",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Network/src/NetworkEvents.cpp",
+    "cache": ".audit/arduino/libraries/Network/src/NetworkEvents.cpp",
+    "sha256": "b2a559ab3c572d9000e33b611cde3542ec88c0cff33a515014df0aa955126643"
+  },
+  {
+    "source": "live https://api.github.com/repos/platformio/platform-espressif32/commits/v9.0.0",
+    "url": "https://api.github.com/repos/platformio/platform-espressif32/commits/v9.0.0",
+    "cache": ".audit/live/5b4ae3649c85ef47",
+    "sha256": "b25dae010cf7f185f00999b919894508e619cec5bce43e662a8f0eb78b4596d6"
+  },
+  {
+    "source": "live https://api.github.com/repos/platformio/platformio-core/commits/v6.2.0",
+    "url": "https://api.github.com/repos/platformio/platformio-core/commits/v6.2.0",
+    "cache": ".audit/live/2fa0e9614dec0c25",
+    "sha256": "c4b12b882b8e93a9c252a67ca1121b8d094924c11f6acbd73910280c5b08485d"
+  },
+  {
+    "source": "live https://api.github.com/repos/espressif/arduino-esp32/commits/4.0.0",
+    "url": "https://api.github.com/repos/espressif/arduino-esp32/commits/4.0.0",
+    "cache": ".audit/live/b62f503eda1b3d5e",
+    "sha256": "148d4874f38d8b7b931e97df272ce04eacea9bb7fd60333325e616ee0c74d48b"
+  },
+  {
+    "source": "live https://api.github.com/repos/espressif/esp-idf/commits/v6.1.1",
+    "url": "https://api.github.com/repos/espressif/esp-idf/commits/v6.1.1",
+    "cache": ".audit/live/edb522b0e7b288ff",
+    "sha256": "273422358aefc0adff0d3811a445b32a700e105d5c1de94028a0752bb091386d"
+  },
+  {
+    "source": "live https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_hal_gpio/esp32/rtc_io_periph.c",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_hal_gpio/esp32/rtc_io_periph.c",
+    "cache": ".audit/live/868e02db3c3176f7",
+    "sha256": "fe266166bf6ee0d0aeeee042958232331a8cd1aee1cbcedc6bd8c2af8097351a"
+  },
+  {
+    "source": "idf docs/en/api-reference/peripherals/gpio/esp32.inc",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/peripherals/gpio/esp32.inc",
+    "cache": ".audit/idf/docs/en/api-reference/peripherals/gpio/esp32.inc",
+    "sha256": "1bc49ba6a02181a0c7b983a1cca7977833cf239a0d914c01fa0fec4e2c90a4d0"
+  },
+  {
+    "source": "idf docs/en/api-reference/peripherals/gpio/esp32s3.inc",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/peripherals/gpio/esp32s3.inc",
+    "cache": ".audit/idf/docs/en/api-reference/peripherals/gpio/esp32s3.inc",
+    "sha256": "97e29609e39712c85be3e2888b13028ad5066d8fb98c12a8b39d7e9aedc1f78c"
+  },
+  {
+    "source": "idf docs/en/api-reference/peripherals/gpio/esp32c3.inc",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/docs/en/api-reference/peripherals/gpio/esp32c3.inc",
+    "cache": ".audit/idf/docs/en/api-reference/peripherals/gpio/esp32c3.inc",
+    "sha256": "27fd55b636e551125bc6d53970d36f0172f2b4177226eb98b28803ce7effd25b"
+  },
+  {
+    "source": "arduino docs/en/api/adc.rst",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/docs/en/api/adc.rst",
+    "cache": ".audit/arduino/docs/en/api/adc.rst",
+    "sha256": "194883436358d7c0933ab03ac997e5727f484aadeac116f7da8b385fd54f9c46"
+  },
+  {
+    "source": "arduino docs/en/api/ledc.rst",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/docs/en/api/ledc.rst",
+    "cache": ".audit/arduino/docs/en/api/ledc.rst",
+    "sha256": "d613d1d59e4dd800c3e6e5a6c0e0c18a11f0cc7f05b77f0a0deb4d542e8c3868"
+  },
+  {
+    "source": "idf components/esp_adc/Kconfig",
+    "url": "https://raw.githubusercontent.com/espressif/esp-idf/v6.1.1/components/esp_adc/Kconfig",
+    "cache": ".audit/idf/components/esp_adc/Kconfig",
+    "sha256": "72b8bd3abaf57efd34cff84ed4dd322dcdecf48e47a7e0bfca441546f2b55b95"
+  },
+  {
+    "source": "arduino libraries/Network/src/NetworkInterface.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/Network/src/NetworkInterface.h",
+    "cache": ".audit/arduino/libraries/Network/src/NetworkInterface.h",
+    "sha256": "9073d938288407770a603281bf79269ab530e28dacbb924a31a51128eab980f5"
+  },
+  {
+    "source": "arduino libraries/NetworkClientSecure/src/NetworkClientSecure.h",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/NetworkClientSecure/src/NetworkClientSecure.h",
+    "cache": ".audit/arduino/libraries/NetworkClientSecure/src/NetworkClientSecure.h",
+    "sha256": "ee6c21548d05d5fb8edee35ae2e8b04781ea2b896d28fd236919829214b98e6a"
+  },
+  {
+    "source": "arduino package/package_esp32_index.template.json",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/package/package_esp32_index.template.json",
+    "cache": ".audit/arduino/package/package_esp32_index.template.json",
+    "sha256": "cc420cd032e200e3aa5b9b7004d695164dc77df5e533b346587742d483444119"
+  },
+  {
+    "source": "arduino libraries/USB/examples/USBHostMouse/USBHostMouse.ino",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/examples/USBHostMouse/USBHostMouse.ino",
+    "cache": ".audit/arduino/libraries/USB/examples/USBHostMouse/USBHostMouse.ino",
+    "sha256": "3352fc83212c0881a847c0867c109de9d5a48aee5bd77d9f333446dbb87c8939"
+  },
+  {
+    "source": "arduino libraries/USB/examples/USBHostMSC_Test/USBHostMSC_Test.ino",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/examples/USBHostMSC_Test/USBHostMSC_Test.ino",
+    "cache": ".audit/arduino/libraries/USB/examples/USBHostMSC_Test/USBHostMSC_Test.ino",
+    "sha256": "89a46b95ebaba3c0f7751dcd144d37f816adbd667a95bfd79e97f4f6288f5e4f"
+  },
+  {
+    "source": "arduino libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino",
+    "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/4.0.0/libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino",
+    "cache": ".audit/arduino/libraries/USB/examples/USBHostCDC_MSC_HID/USBHostCDC_MSC_HID.ino",
+    "sha256": "1b40f17944ba9b160bcb8f44cb543ca4927866816891acf5bdfe6044f5be60ba"
+  }
+]

@@ -1,0 +1,2 @@
+# Quy tắc làm việc
+Đọc PROJECT_SPEC.md đến hết FINAL OVERRIDE, VERSION_MANIFEST.md, PROGRESS.md, CHANGELOG.md và reports/unresolved-issues.md trước khi tiếp tục. Phạm vi là Volume I. Làm theo thứ tự chương và lưu kết quả rà soát tại mỗi bước. Văn bản tiếng Việt, giữ tên API gốc. Chỉ thay đổi baseline khi đã ghi lý do và bằng chứng. Đối chiếu mã nguồn đúng tag. Tách thông số SoC, module, PCB, variant và cấu hình. Không tự nạp firmware, cài công cụ toàn hệ thống hoặc suy đoán sơ đồ chân. Ghi riêng kiểm tra tĩnh, biên dịch và kiểm tra phần cứng.
