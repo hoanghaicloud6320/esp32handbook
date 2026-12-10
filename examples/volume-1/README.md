@@ -52,3 +52,5 @@ with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as udp:
 ```
 
 Cấu hình chân bắt buộc dùng guard để tránh điều khiển chân flash hoặc strap theo phỏng đoán. Đọc [profile và danh sách điểm mở](../../reports/unresolved-issues.md) trước khi nối dây. Không có thủ tục nào tự upload hoặc xóa flash.
+
+**dac-sweep · chỉ Classic.** Chuẩn bị như các ví dụ khác, với tên dac-sweep. Đấu GPIO25/32/33, điện trở 10 kΩ và diode theo [chương 07](../../docs/volume-1/chapters/07.md). Mở console 115200 rồi reset để thu đủ 256 dòng CSV. Chưa chạy trên board.

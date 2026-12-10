@@ -32,3 +32,4 @@ Thêm chương 28 và đối chiếu nguồn theo tag.
 2026-12-10 · Gate 7. Hoàn thiện phụ lục A–H, đối chiếu pin kit/SoC, phân biệt DAC index và alias, bổ sung hợp đồng USB, ADC, timing và mạng. Chuẩn bị thử toàn bộ bộ ví dụ trong thư mục tạm và lưu báo cáo rà soát tĩnh.
 
 2026-12-10 · Bổ sung ba sơ đồ SuperMini trong phụ lục B. Hai hình mặt USB-C giúp phân biệt S3FH4R2 (2 × 9 chân) với C3FN4 (2 × 8 chân); hình thứ ba ghi 20 pad GPIO mặt hàn của S3. Việc khớp với PCB người đọc vẫn cần so nhãn thực tế.
+2026-12-10 · Bổ sung bảng GPIO và các bài thực hành PWM, ADC, DAC cho chương 06–07; lưu bản đặc tả gốc writing-block.md.

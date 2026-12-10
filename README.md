@@ -11,3 +11,5 @@
 | Kiểm tra cơ sở của một kết luận | [Manifest](VERSION_MANIFEST.md) · [Nguồn](references/source-index.md) · [Kết quả rà soát](reports/static-review.md) |
 
 Baseline dùng PlatformIO Core 6.2.0, espressif32 9.0.0, Arduino-ESP32 4.0.0 và IDF 6.1.1. Các ví dụ đã rà soát tĩnh, chưa biên dịch hoặc thử trên board. Tên profile phần cứng là giả thiết có điều kiện. Đặc tả cùng FINAL OVERRIDE lưu trong [PROJECT_SPEC.md](PROJECT_SPEC.md); trạng thái nối tiếp trong [PROGRESS.md](PROGRESS.md).
+
+[Đặc tả gốc về phạm vi hai volume](references/writing-block.md) mô tả chi tiết Volume I và chủ đề dành cho Volume II. Quy tắc thực hiện hiện hành nằm trong PROJECT_SPEC.md.

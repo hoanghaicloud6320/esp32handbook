@@ -1,6 +1,6 @@
 # Trạng thái bàn giao · 2026-12-10
 
-**Gate 7 · Volume I hoàn tất theo FINAL OVERRIDE.** Đã soạn và rà soát tĩnh 29 chương, 8 phụ lục, 4 profile, diagnostics và 16 ví dụ độc lập. Baseline được khóa theo metadata chính thức. Đọc [mục lục](docs/volume-1/README.md), [báo cáo cuối](reports/static-review.md) và [điểm mở](reports/unresolved-issues.md).
+**Gate 7 · Volume I hoàn tất theo FINAL OVERRIDE.** Đã soạn và rà soát tĩnh 29 chương, 8 phụ lục, 4 profile, diagnostics và 17 ví dụ độc lập. Baseline được khóa theo metadata chính thức. Đọc [mục lục](docs/volume-1/README.md), [báo cáo cuối](reports/static-review.md) và [điểm mở](reports/unresolved-issues.md).
 
 Không còn chương đang biên soạn. Trạng thái đã lưu đủ để tiếp tục nếu nhận thêm schematic/ảnh board, yêu cầu thử build hoặc cập nhật baseline. Mỗi kiểm thử mới cần ghi riêng phiên bản, env, lệnh và kết quả. Không cần quyết định hay phê duyệt để kết thúc phạm vi kiểm tra tĩnh hiện tại.
 
