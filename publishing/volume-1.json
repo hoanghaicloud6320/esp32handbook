@@ -1,5 +1,6 @@
 {
   "volume": 1,
+  "readerSources": "reader-sources.json",
   "title": "ESP32",
   "subtitle": "THE MINIMAL API HANDBOOK",
   "edition": "Vietnamese Edition",

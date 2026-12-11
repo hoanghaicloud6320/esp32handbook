@@ -3,7 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from hashlib import sha256
 from html import escape
-from importlib.metadata import version
+from reader_sources import anchor as reader_anchor, fragment, validate_inputs, validate_print_scope
 import json
 import logging
 import os
@@ -78,6 +78,15 @@ def assemble(m, sample, work):
     ids = {(base / name).resolve(): "doc-" + Path(name).stem for name in selection}
     assets = {(base / p).resolve(): f"fig-{i}" for i, p in enumerate(m["assets"])}
     require(all(p.is_file() for p in assets), "Missing required artwork")
+    placements = json.loads(read(PUB / m["readerSources"])) if m.get("readerSources") else {}
+    provenance = validate_inputs(placements, ROOT) if placements else {}
+    all_targets = {(base / n).resolve(): "doc-" + Path(n).stem for n in order}
+    all_targets.update(assets)
+    audit = {n: [] for n in selection}
+    for owner, group in placements.items():
+        require(any(Path(n).stem == owner for n in order), f"Unknown chapter {owner}")
+        for entry in group:
+            all_targets[ROOT / entry["source"]] = reader_anchor(entry["source"])
     seen = set()
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     repo = m["repository"] + "/blob/" + revision + "/"
@@ -87,26 +96,38 @@ def assemble(m, sample, work):
     match = re.compile(r"(?<![\w.])(?:" + "|".join(map(re.escape, sorted(terms, key=lambda t: (-len(t), t)))) + r")(?!\w)")
     hits = defaultdict(list)
     refs, inventory, toc, sections = {}, {}, [], []
-    def resolve(doc, path):
+    def resolve(doc, path, owner):
         for a in doc.select("a[href]"):
             u = urlsplit(a["href"])
             if u.scheme:
                 require(u.scheme in ("http", "https"), f"Unsupported link: {u}")
                 url = a["href"]
+                # Declaration labels already print the exact line number.
+                if path == ROOT / m["indexDeclarations"] and re.fullmatch(r"L\d+", u.fragment):
+                    url = url.split("#")[0]
             else:
                 dest = (path.parent / unquote(u.path)).resolve()
                 require(dest.exists() and dest.is_relative_to(ROOT), f"Broken link in {path}: {a}")
-                target = ids.get(dest) or assets.get(dest)
+                target = all_targets.get(dest)
+                if dest == base / m["contents"]:
+                    target = "contents"
                 if target:
-                    require(not u.fragment, f"Section link requires an anchor: {a}")
+                    if u.fragment:
+                        require(dest == ROOT / m["indexDeclarations"] and re.fullmatch(r"ch\d+", u.fragment),
+                                f"Unknown section target {a}")
+                        target += "-" + u.fragment
+                    audit.setdefault(owner, []).append(dict(source=path.relative_to(ROOT).as_posix(),
+                                                            dependency=dest.relative_to(ROOT).as_posix(),
+                                                            target=target))
                     a["href"], a["class"] = "#" + target, "page-ref"
                     continue
-                url = repo + dest.relative_to(ROOT).as_posix() + ("#" + u.fragment if u.fragment else "")
+                require(not placements, f"Unresolved reader dependency in {path}: {a}")
+                url = repo + dest.relative_to(ROOT).as_posix()
             number = refs.setdefault(url, (len(refs)+1, a.get_text()))[0]
             a["href"] = f"#ref-{number}"
             a.append(soup(f"<sup>[{number}]</sup>"))
     guide = contents.find("p")
-    resolve(guide, base / m["contents"])
+    resolve(guide, base / m["contents"], "frontmatter")
     front = read(PUB / m["frontmatter"]).format(**m, revision=revision[:12], guide=str(guide))
     for part, names in m["parts"].items():
         names = [n for n in names if n in selection]
@@ -119,8 +140,24 @@ def assemble(m, sample, work):
             doc, inventory[name] = render_source(path)
             doc_id = ids[path.resolve()]
             require(doc.h1 and doc.h1.text.startswith(path.stem + " · "), f"Number mismatch: {name}")
+            if placements and name == "chapters/00.md":
+                for el in doc.select("code"):
+                    if el.text == "templates/platformio":
+                        el.replace_with("project vừa tạo theo hướng dẫn trong chương này")
+                    elif el.text == "VERSION_MANIFEST.md":
+                        link = doc.new_tag("a", href="../../../VERSION_MANIFEST.md")
+                        link.string = "bảng phiên bản ở phụ lục H"
+                        el.replace_with(link)
+            resolve(doc, path, name)
+            for entry in placements.get(path.stem, []):
+                addition = fragment(entry, ROOT, MD)
+                resolve(addition, ROOT / entry["source"], name)
+                if entry["source"] == "publishing/start-project.md":
+                    doc.h1.insert_after(*list(addition.contents))
+                else:
+                    doc.extend(list(addition.contents))
             for j, h in enumerate(doc.select("h1,h2,h3,h4")):
-                h["id"] = doc_id if j == 0 else f"{doc_id}-h{j}"
+                h["id"] = h.get("id", doc_id if j == 0 else f"{doc_id}-h{j}")
                 if h.name in ("h1", "h2"):
                     cls = "major" if j == 0 else "minor"
                     toc.append(f'<a class="{cls}" href="#{h["id"]}">{escape(h.text)}</a>')
@@ -145,7 +182,6 @@ def assemble(m, sample, work):
             for note in doc.select("p"):
                 if note.get_text(strip=True).startswith("Đối chiếu "):
                     note["class"] = "evidence"
-            resolve(doc, path)
             label = f'<div class="part" id="{part_id}">{escape(part)}</div>' if i == 0 else ""
             sections.append(f"<section>{label}{doc}</section>")
     require(sample or seen == set(assets), "Required image omitted")
@@ -155,10 +191,24 @@ def assemble(m, sample, work):
         bibliography.append(f'<p id="ref-{num}"><b>[{num}] {escape(label)}</b> · <a href="{escape(url)}">{escape(displayed)}</a></p>')
     for anchor, title in (("references", m["references"]), ("index", "Chỉ mục kỹ thuật")):
         toc.append(f'<a class="major" href="#{anchor}">{escape(title)}</a>')
-    body = (front + '<nav class="toc"><h1>Mục lục</h1>' + "".join(toc) + "</nav>" + "".join(sections)
+    body = (front + '<nav class="toc"><h1 id="contents">Mục lục</h1>' + "".join(toc) + "</nav>" + "".join(sections)
             + f'<section class="bib"><h1 id="references">{escape(m["references"])}</h1>'
-            + f'<p>Đường dẫn trong kho tính từ {escape(m["repository"])} tại bản {revision[:12]}.</p>'
+            + f'<p>Nguồn biên soạn và cập nhật tùy chọn: {escape(m["repository"])} tại bản {revision[:12]}.</p>'
             + "".join(bibliography) + '</section><section><h1 id="index">Chỉ mục kỹ thuật</h1>')
+    if placements:
+        markup = soup(body)
+        validate_print_scope(markup, m["repository"])
+        targets = {el["id"] for el in markup.select("[id]")}
+        for a in markup.select("a.page-ref"):
+            if a["href"][1:] not in targets:
+                require(sample, f"Missing printed section: {a}")
+                a.replace_with(a.get_text() + " (xem bản đầy đủ)")
+        if sample:
+            body = str(markup)
+        report = dict(scope=selection, placements=placements, inputs=provenance, dependencies=audit,
+                      result="sample" if sample else "PASS")
+        (work / ("sample-reader.json" if sample else "reader-audit.json")).write_text(
+            json.dumps(report, ensure_ascii=False, indent=2), encoding="utf8")
     return body, hits, inventory
 
 

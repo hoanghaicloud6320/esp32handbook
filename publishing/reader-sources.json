@@ -1,0 +1,206 @@
+{
+  "10": [
+    {
+      "source": "examples/volume-1/uart-loopback.cpp",
+      "title": "uart-loopback · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "11": [
+    {
+      "source": "examples/volume-1/i2c-register.cpp",
+      "title": "i2c-register · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "12": [
+    {
+      "source": "examples/volume-1/spi-loopback.cpp",
+      "title": "spi-loopback · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "13": [
+    {
+      "source": "examples/volume-1/usb-cdc.cpp",
+      "title": "usb-cdc · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "14": [
+    {
+      "source": "examples/volume-1/pcnt-window.cpp",
+      "title": "pcnt-window · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "15": [
+    {
+      "source": "examples/volume-1/i2s-capture.cpp",
+      "title": "i2s-capture · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "21": [
+    {
+      "source": "examples/volume-1/ble-read.cpp",
+      "title": "ble-read · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "22": [
+    {
+      "source": "examples/volume-1/tcp-client.cpp",
+      "title": "tcp-client · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "23": [
+    {
+      "source": "examples/volume-1/tcp-events.cpp",
+      "title": "tcp-events · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "25": [
+    {
+      "source": "examples/volume-1/preferences-read.cpp",
+      "title": "preferences-read · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "26": [
+    {
+      "source": "examples/volume-1/timer-wake.cpp",
+      "title": "timer-wake · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "28": [
+    {
+      "source": "examples/volume-1/udp-snapshot.cpp",
+      "title": "udp-snapshot · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "00": [
+    {
+      "source": "publishing/start-project.md",
+      "title": "Từ thư mục trống đến dòng log đầu tiên",
+      "kind": "markdown"
+    }
+  ],
+  "01": [
+    {
+      "source": "reports/compatibility-matrix.md",
+      "title": "Chọn environment theo board",
+      "kind": "markdown"
+    },
+    {
+      "source": "templates/platformio/platformio.ini",
+      "title": "platformio.ini · cấu hình chung cho A–D",
+      "kind": "listing"
+    }
+  ],
+  "02": [
+    {
+      "source": "templates/platformio/src/main.cpp",
+      "title": "Diagnostics · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "04": [
+    {
+      "source": "board-profiles/esp32_classic/README.md",
+      "title": "ESP32 Classic",
+      "kind": "markdown"
+    },
+    {
+      "source": "board-profiles/esp32s3_n16r8/README.md",
+      "title": "ESP32-S3 N16R8",
+      "kind": "markdown"
+    },
+    {
+      "source": "board-profiles/esp32s3_n4r2/README.md",
+      "title": "ESP32-S3 N4R2 SuperMini",
+      "kind": "markdown"
+    },
+    {
+      "source": "board-profiles/esp32c3_supermini/README.md",
+      "title": "ESP32-C3 SuperMini",
+      "kind": "markdown"
+    }
+  ],
+  "06": [
+    {
+      "source": "examples/volume-1/button-irq.cpp",
+      "title": "button-irq · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "07": [
+    {
+      "source": "examples/volume-1/adc-meter.cpp",
+      "title": "adc-meter · src/main.cpp",
+      "kind": "listing"
+    },
+    {
+      "source": "examples/volume-1/status-ledc.cpp",
+      "title": "status-ledc · src/main.cpp",
+      "kind": "listing"
+    },
+    {
+      "source": "examples/volume-1/dac-sweep.cpp",
+      "title": "dac-sweep · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "08": [
+    {
+      "source": "examples/volume-1/pulse.cpp",
+      "title": "pulse · src/main.cpp",
+      "kind": "listing"
+    }
+  ],
+  "A": [
+    {
+      "source": "references/api/declarations.md",
+      "title": "Khai báo API theo chương",
+      "kind": "declarations"
+    }
+  ],
+  "F": [
+    {
+      "source": "examples/volume-1/lab_config.h",
+      "title": "include/lab_config.h · cấu hình bài thực hành",
+      "kind": "listing"
+    },
+    {
+      "source": "patterns/line-framer.h",
+      "title": "include/line-framer.h · bộ tách dòng",
+      "kind": "listing"
+    },
+    {
+      "source": "examples/volume-1/README.md",
+      "title": "Đấu nối, cách thử và kết quả mong đợi",
+      "kind": "lab-guide"
+    }
+  ],
+  "H": [
+    {
+      "source": "VERSION_MANIFEST.md",
+      "title": "Phiên bản và định danh gói",
+      "kind": "markdown"
+    },
+    {
+      "source": "references/source-index.md",
+      "title": "Phạm vi bằng chứng kỹ thuật",
+      "kind": "source-guide"
+    },
+    {
+      "source": "reports/unresolved-issues.md",
+      "title": "Điều kiện còn chờ xác minh",
+      "kind": "markdown"
+    }
+  ]
+}

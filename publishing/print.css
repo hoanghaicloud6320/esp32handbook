@@ -46,3 +46,4 @@ sup {font:7.5pt BookSans;vertical-align:super}
 section:has(> #doc-14) h2 {margin:4pt 0 2pt}
 section:has(> #doc-14) p {margin-bottom:2pt}
 section:has(> #doc-14) td,section:has(> #doc-14) th {padding:2pt}
+.declarations p {margin:0 0 3pt; padding:2pt 0; border-bottom:.3pt solid #ccc; break-inside:avoid}

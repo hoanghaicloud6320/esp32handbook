@@ -19,3 +19,21 @@ Bộ kiểm tra tĩnh hiện có trả về PASS. Bộ kiểm tra xuất bản �
 Đã đọc các trang đại diện trên ảnh thang xám, gồm bìa, hướng dẫn, mục lục, chương 07, 14, 15, 22, phần ngắt của khối mã, đồ thị ADC/DAC, sơ đồ SuperMini và connector, bảng dài lặp tiêu đề, ghi chú trạng thái, danh mục nguồn và chỉ mục. Đây là kiểm tra theo mẫu trên màn hình. Lần xuất này chưa có bản in thử vật lý. Mức xác minh phần cứng vẫn theo từng nguồn.
 
 Hai lần dựng đầy đủ liên tiếp từ cùng nguồn và môi trường cho cùng 557.517 byte. SHA-256: dfcd83b74bd3e7c02d19ee19d0f0aa7d3257d79c73d5b382dc5d6cf11212ce74. Thời gian chuẩn để đóng gói font lấy từ commit nguồn qua SOURCE_DATE_EPOCH.
+
+## Bản tự chứa · 2026-12-11
+
+Bản 71 trang và bộ dựng trước sửa đổi được lưu ở commit 9e236f2. Bản mở rộng kiểm tra toàn bộ 29 chương và 8 phụ lục. Phạm vi đầu vào trực tiếp giữ 30 khối mã/190 dòng, 23 bảng và 7 hình SVG. Bổ sung 32 nguồn đã khai báo để người đọc thao tác từ sách. Danh sách chi tiết theo chương được tái tạo trong reader-audit.json của mỗi lần dựng đầy đủ.
+
+| Nhu cầu của người đọc | Nguồn biên soạn | Vị trí trong bản 100 trang |
+|---|---|---|
+| Dựng project trống, cài Core, chọn env, build/nạp/monitor | publishing/start-project.md và chương 00 | Chương 00, tr. 8–9 |
+| Tạo cấu hình cho cả bốn board và nhận biết log đầu tiên | reports/compatibility-matrix.md, templates/platformio/platformio.ini và src/main.cpp | Chương 01, tr. 11 và chương 02, tr. 13 |
+| Nhận diện board, giới hạn xác minh, thứ tự chân | Bốn board-profiles, các bảng và hình gốc | Chương 04, tr. 15–17, phụ lục B–C |
+| Tạo lại 17 chương trình thực hành | Các tệp .cpp được chương dẫn tới trong examples/volume-1 | Mã đầy đủ tại từng chương tương ứng, tr. 20–60 |
+| Tra chữ ký và header API | references/api/declarations.md | Phụ lục A, từ tr. 63 |
+| Điền macro, dùng parser, đấu nối, đối chiếu đầu ra và thử TCP/UDP | lab_config.h, patterns/line-framer.h và quy trình thử examples/volume-1/README.md | Phụ lục F, từ tr. 87 |
+| Kiểm tra version và giới hạn | VERSION_MANIFEST.md, references/source-index.md, reports/unresolved-issues.md | Phụ lục H, tr. 91–93 |
+
+Đã rà soát hướng dẫn và mã khi giả định người đọc chỉ có sách, công cụ chuẩn cùng thiết bị phù hợp. Kiểm tra tĩnh đạt cho bảo toàn nội dung, cấu hình bốn board và phụ thuộc nội bộ. PDF đạt kiểm tra tự động và kiểm tra theo mẫu thang xám cho hướng dẫn project trống, cấu hình, diagnostics, board profiles, mã thực hành, khai báo API, sơ đồ chân, cách thử và chỉ mục. Bản cuối có 185 mục chỉ mục. Hướng dẫn khởi tạo cần Internet để cài các gói PlatformIO chính thức lần đầu. Các thông số PCB còn PROVISIONAL phải xác nhận trên board của người đọc. Phạm vi kiểm định là xuất bản, chưa biên dịch firmware, đo phần cứng hoặc in thử trên giấy.
+
+Hai lần dựng toàn bộ cho PDF giống nhau từng byte, dung lượng 720.518 byte, SHA-256 ba408c8e282c5195996fb8587372cdea79f41d87e83817bc39777295fef66442. Hai phép thử loại một profile và loại mã dac-sweep đều bị chặn. Kiểm tra 202 liên kết ngoài trong PDF xác nhận không có liên kết đến file cục bộ hoặc kho handbook.
